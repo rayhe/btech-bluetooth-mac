@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>0001 - ServiceClassIDList</key>
+	<array>
+		<data>ER4=</data>
+	</array>
+	<key>0004 - ProtocolDescriptorList</key>
+	<array>
+		<array>
+			<data>AQA=</data>
+		</array>
+		<array>
+			<data>AAMA</data>
+			<data>Cg==</data>
+		</array>
+	</array>
+	<key>0009 - BluetoothProfileDescriptorList</key>
+	<array>
+		<array>
+			<data>ER4=</data>
+			<data>AQg=</data>
+		</array>
+	</array>
+	<key>0100 - ServiceName*</key>
+	<string>Hands-Free unit</string>
+	<key>0311 - SupportedFeatures</key>
+	<integer>63</integer>
+</dict>
+</plist>
